@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amulet Path</title>
+    <link rel="stylesheet" href="amuletpath.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/EaselPlugin.min.js"></script>
+
+    <script src="amuletpath.js" defer></script>
+</head>
+<body>
+    <button onclick="openFullscreen();">Open Fullscreen</button>
+    <button onclick="closeFullscreen();">Close Fullscreen</button>
+    <section class="section01">
+        
+        <svg viewBox= "0 0 1 1">
+            <line class="thread" id="step1" x1=".5" y1="0" x2=".5" y2=".1"></line>
+        </svg> 
+
+        <img id="amulette1" class="amulette amulette--drop" src="assets/vide.png" alt="amulette">
+        <button class="btn_plouf">Plouf</button>
+                
+        <img class="wave1" src="assets/vagua1.png" alt="VAGUES">
+        <img class="wave2" src="assets/vagua2.png" alt="VAGUES">
+    </section>
+
+    <section>
+        <div class="section02"></div>
+
+        <div class="section03">
+            <img id="amulette2" class="amulette amulette--hidden amulette--center" src="assets/vide.png" alt="amulette">
+        </div>
+    </section>
+
+</body>
+</html>

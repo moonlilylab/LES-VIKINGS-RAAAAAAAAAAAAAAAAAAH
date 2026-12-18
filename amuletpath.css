@@ -1,0 +1,119 @@
+body{
+    margin: 0;
+}
+
+@keyframes kp-wobble-el {
+  0% { transform: translateX(0) rotate(0); }
+  20% { transform: translateX(-15px) rotate(-4.95deg); }
+  40% { transform: translateX(12px) rotate(3deg); }
+  60% { transform: translateX(-9px) rotate(-3deg); }
+  80% { transform: translateX(6px) rotate(1.5deg); }
+  100% { transform: translateX(0) rotate(0); }
+}
+
+.section01{
+    background-image: url("assets/fond.png");
+    height: 100vw;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: top;
+}
+
+.thread{
+    stroke: #fff;
+    stroke-width: 5px;
+    vector-effect: non-scaling-stroke;
+}
+
+svg{
+    position: absolute;
+}
+
+.btn_plouf{
+    height: 100px;
+    width: 100px;
+    font-size: 12px;
+    top: 50%;
+    left: 50%;
+    position: sticky;
+    translate: -50% 0;
+    z-index: 1;
+}
+
+.amulette{
+    width: 10vw;
+    height: 10vw;
+}
+
+.amulette--drop{
+    left: 50%;
+    top: 10%;
+    position: absolute;
+    translate: -50% 0;
+}
+
+.amulette--hidden{
+    display: none;
+}
+
+.amulette--descent{
+    background-color: #fff;
+    position: fixed;
+    top: 0;
+    left: 50%;
+
+    /* mix-blend-mode: difference;
+    filter: invert(1);
+    z-index: 10; */
+}
+
+.amulette--center{
+    position: sticky;
+    top: 50%;
+    left: 50%;
+    translate: -50% -100%;
+    mix-blend-mode: difference;
+    filter: invert(1);
+    z-index: 10;
+}
+
+.section02{
+    background-color: bisque;
+    height: 100vw;
+
+    position: relative;
+}
+
+.section03{
+    background-color: #000;
+    height: 100vw;
+}
+
+.wave1{
+    width: 100%;
+
+    left: 50%;
+    bottom: 0;
+    position: absolute;
+    transform-origin: bottom;
+    translate: -50% 0;
+
+    animation: kp-wobble-el 7300ms ease-in-out 0ms infinite normal none;
+
+    /* animation-name: rotate-scale-up;
+    animation-duration: 1s;
+    animation-iteration-count: 3; */
+}
+
+.wave2{
+    width: 100%;
+
+    left: 50%;
+    bottom: 0;
+    position: absolute;
+    transform-origin: bottom;
+    translate: -50% 0;
+
+    animation: kp-wobble-el 7300ms ease-in-out 0ms infinite reverse none;
+}
